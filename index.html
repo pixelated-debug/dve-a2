@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haven Modular Daybed – Concept prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.4.0/dist/model-viewer.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="notice">Concept prototype · Independent design study · Not a real store, and nothing here is for sale</div>
+<header>
+  <nav class="nav">
+    <a class="brand" href="#">Haven<sup>®</sup></a>
+    <ul class="menu">
+      <li><a href="#">ESSENTIALS ⌄</a></li>
+      <li><a href="#">FURNITURE ⌄</a></li>
+      <li><a href="#">ROOMS ⌄</a></li>
+      <li><a href="#">NEW</a></li>
+    </ul>
+    <div class="icons">
+      <button aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
+      <button aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+      <button aria-label="Cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><b id="count">0</b></button>
+    </div>
+  </nav>
+</header>
+
+<div class="crumbs"><a href="#">Home</a> / <a href="#">Essentials</a> / <span>Haven Modular Daybed</span></div>
+
+<main class="product" id="product">
+  <div class="media">
+    <div class="rail" role="toolbar" aria-label="Model controls" aria-orientation="vertical">
+      <div class="rg">
+        <h3>Hotspots</h3>
+        <div class="opts">
+          <button data-hotspots="show" class="on" aria-pressed="true">Show</button>
+          <button data-hotspots="hide" aria-pressed="false">Hide</button>
+        </div>
+      </div>
+      <div class="rg">
+        <h3>View</h3>
+        <div class="opts">
+          <button data-view="top" aria-pressed="false">Top</button>
+          <button data-view="side" aria-pressed="false">Side</button>
+          <button data-view="front" class="on" aria-pressed="true">Front</button>
+        </div>
+      </div>
+      <div class="rg">
+        <h3>Animations</h3>
+        <div class="opts">
+          <button data-play="exploded view">Exploded view</button>
+          <button data-play="fold out + table lift">Fold out + lift table</button>
+          <button data-play="fold out + table flip">Fold out + flip table</button>
+          <button data-play="pull out">Pull out</button>
+          <button data-play="all">Play all</button>
+        </div>
+      </div>
+    </div>
+    <model-viewer id="mv" poster="poster.webp" alt="Haven modular daybed 3D model" camera-controls touch-action="pan-y"
+      tone-mapping="neutral" shadow-intensity="1.2" exposure="1" interaction-prompt="none"
+      camera-orbit="20deg 72deg 92%" ar ar-modes="scene-viewer quick-look">
+      <button class="Hotspot" slot="hotspot-1" data-anim="exploded view" data-surface="0 0 1022 1024 1104 0.333 0.333 0.334" data-visibility-attribute="visible" aria-label="Play Backboard animation">
+        <div class="HotspotAnnotation">Backboard</div>
+      </button>
+      <button class="Hotspot label-left" slot="hotspot-2" data-anim="fold out + table flip" data-surface="2 0 1005 1008 1056 0.333 0.333 0.334" data-visibility-attribute="visible" aria-label="Play Flip-out table animation">
+        <div class="HotspotAnnotation">Flip-out table</div>
+      </button>
+      <button class="Hotspot label-left" slot="hotspot-3" data-anim="fold out + table lift" data-surface="3 0 1408 1405 1411 0.333 0.333 0.334" data-visibility-attribute="visible" aria-label="Play Fold-out cushion animation">
+        <div class="HotspotAnnotation">Fold-out cushion</div>
+      </button>
+      <button class="Hotspot label-left" slot="hotspot-4" data-anim="exploded view" data-surface="5 0 1378 1379 1597 0.333 0.333 0.334" data-visibility-attribute="visible" aria-label="Play Long cushion animation">
+        <div class="HotspotAnnotation">Long cushion</div>
+      </button>
+    </model-viewer>
+  </div>
+
+  <div class="details">
+    <p class="path">Home / Collections / Daybeds /</p>
+    <h1>Haven Modular Daybed</h1>
+    <p class="sku">HVN-DB3-OAK-CRM</p>
+    <div class="prices"><span class="was">$2,399.00</span><span class="now">$1,899.00</span><span class="save">Save 20%</span></div>
+    <p class="tax">Tax included. Prices shown are after discounts if any. <a href="#">Shipping</a> calculated at checkout.</p>
+    <div class="row"><span>Dimensions (CM)</span><span class="v">L210 × W90 × H85</span></div>
+    <div class="row"><span class="avail"><i></i>Available for pre-order.</span></div>
+
+    <div class="colhead"><span>COLOR</span><span>3 options available</span></div>
+    <div class="matcard"><i id="matSwatch"></i><div><b id="matName">Oak &amp; Cream</b><small id="matDesc">Oak and pine frame, cream upholstery</small></div></div>
+    <div class="tiles" id="tiles"></div>
+
+    <button class="cta" id="add">Add to cart</button>
+    <button class="cta alt" id="swatchBtn">Order fabric swatches</button>
+
+    <div class="acc">
+      <details open><summary>Description</summary><p>A low wooden daybed with a curved backboard, a flip-out side table and folding cushions. Unfold a cushion to turn it into a guest bed, or lift the table for a laptop or tea.</p></details>
+      <details><summary>Materials &amp; care</summary><p>Solid wood frame with a natural oil finish. Removable woven covers; spot clean with a damp cloth.</p></details>
+      <details><summary>Delivery &amp; returns</summary><p>Ships flat-packed with tool-free assembly.</p></details>
+    </div>
+    <p class="sample">Sample product details for this concept.</p>
+  </div>
+</main>
+
+<footer><span>© 2026 Concept Studio · Prototype for portfolio and presentation use only</span><span>Haven is a fictional brand created for this concept.</span></footer>
+<div class="toast" id="toast"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
